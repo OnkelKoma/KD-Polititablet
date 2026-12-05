@@ -1,0 +1,12 @@
+{
+    "version": "2.2.0",
+    "download": "https://komadev.dk",
+    "critical": false,
+    "changelog": [
+        "Omdøbt fra kd_police til kd_polititablet (tabellerne flyttes automatisk)",
+        "Kaldesignaler på politibiler: Bravo (patrulje), Charlie (civil), Foxtrot, Mike, Hotel, Tango, November, Lima",
+        "Flådestyring åbner på din position og opdaterer live hvert sekund, ingen glidende markører",
+        "Tabletten åbner med det samme",
+        "Versionstjek med påmindelse og besked til admins"
+    ]
+}
