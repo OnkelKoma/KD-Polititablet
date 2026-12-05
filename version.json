@@ -1,8 +1,11 @@
 {
-    "version": "2.2.0",
+    "version": "2.2.1",
     "download": "https://komadev.dk",
     "critical": false,
     "changelog": [
+        "Politi GPS: betjente til fods vises kun på kortet, når de bærer en Politi GPS (item politi_gps)",
+        "I et køretøj vises positionen altid, nødkald vises altid",
+        "Betjente til fods med GPS vises i Flådestyring (laget Til fods (GPS))",
         "Omdøbt fra kd_police til kd_polititablet (tabellerne flyttes automatisk)",
         "Kaldesignaler på politibiler: Bravo (patrulje), Charlie (civil), Foxtrot, Mike, Hotel, Tango, November, Lima",
         "Flådestyring åbner på din position og opdaterer live hvert sekund, ingen glidende markører",
