@@ -1,8 +1,12 @@
 {
-    "version": "2.3.0",
+    "version": "2.3.1",
     "download": "https://komadev.dk",
     "critical": false,
     "changelog": [
+        "Bedre bilbilleder fra /kdbilfoto: tæt beskåret, ingen pletter, ingen lys kant",
+        "Sort første billede opdages og tages om, fejlede biler prøves igen",
+        "'Du er her' i Flådestyring kræver også Politi GPS, når du er til fods",
+        "install/items.md med færdige ox_inventory-items",
         "Ny garage i realistisk vognpark-design med store køretøjsbilleder",
         "Automatisk billedværktøj /kdbilfoto laver gennemsigtige PNG'er af nye biler",
         "Config.Modules: sluk garage, våbenkammer, håndjern m.m. hvis I har andre scripts",
