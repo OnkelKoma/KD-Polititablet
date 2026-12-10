@@ -1,31 +1,12 @@
 {
-    "version": "2.4.0",
+    "version": "2.5.0",
     "download": "https://komadev.dk",
     "critical": false,
     "changelog": [
-        "Zoner i Flådestyring: ledelsen tegner Bandeområde, Meget stofaktivitet, Forbudt område, Visitationszone m.m. på kortet",
-        "Zoner kan have navn, note og udløbstid, gemmes i databasen og ses live af alle betjente på vagt",
-        "Politibiler bliver på kortet, også når ingen sidder i dem (mærket TOM / Ubemandet)",
-        "Statusskift, patruljestatus og zoner skrives i loggen",
-        "Nye exports GetZones og GetZonesAt til andre scripts",
-        "Bedre bilbilleder fra /kdbilfoto: tæt beskåret, ingen pletter, ingen lys kant",
-        "Sort første billede opdages og tages om, fejlede biler prøves igen",
-        "'Du er her' i Flådestyring kræver også Politi GPS, når du er til fods",
-        "install/items.md med færdige ox_inventory-items",
-        "Ny garage i realistisk vognpark-design med store køretøjsbilleder",
-        "Automatisk billedværktøj /kdbilfoto laver gennemsigtige PNG'er af nye biler",
-        "Config.Modules: sluk garage, våbenkammer, håndjern m.m. hvis I har andre scripts",
-        "bridge/ med events og exports til andre scripts",
-        "Flådestyring kan ikke zoomes ud forbi kortet",
-        "Det lyse skær omkring tabletten er fjernet",
-        "Automatisk patrulje, når du sætter dig i en politibil med kaldesignal",
-        "Blå blink og sirene vises på bilikonet i Flådestyring",
-        "Ledelsen kan spore en patrulje på kortet",
-        "Lysere kort",
-        "Politi GPS: betjente til fods vises kun på kortet, når de bærer en Politi GPS (item politi_gps)",
-        "I et køretøj vises positionen altid, nødkald vises altid",
-        "Betjente til fods med GPS vises i Flådestyring (laget Til fods (GPS))",
-        "Omdøbt fra kd_police til kd_polititablet (tabellerne flyttes automatisk)",
-        "Kaldesignaler på politibiler: Bravo (patrulje), Charlie (civil), Foxtrot, Mike, Hotel, Tango, November, Lima"
+        "Discord-log for ledelsen",
+        "Forbedret garage",
+        "Forbedret Flådestyring",
+        "Opdateret design",
+        "Diverse fejlrettelser"
     ]
 }
